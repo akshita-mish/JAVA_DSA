@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 public class largest_element {
     public static int largest(int[] arr){
         int max=arr[0];

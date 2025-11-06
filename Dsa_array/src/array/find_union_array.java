@@ -1,3 +1,5 @@
+package array;
+
 import java.util.HashSet;
 
 public class find_union_array {
